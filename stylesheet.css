@@ -1,0 +1,257 @@
+/*
+ * IP Scanner — applet stylesheet
+ *
+ * Slate and green rather than the plum used by the Gospel applet: this is a
+ * diagnostic tool and should read as one at a glance.
+ *
+ * Colour carries information here rather than decoration. Green means a host
+ * answered, green means a port is open, amber means work in progress, red
+ * means the scan could not run, and dimmed grey means no reply. Nothing is
+ * tinted for looks alone.
+ */
+
+.ipscan-popup .popup-menu-content {
+    padding: 0;
+    margin: 0;
+}
+
+.ipscan-popup {
+    -arrow-background-color: #0f1417;
+    -arrow-border-color: #22303a;
+    -arrow-border-width: 1px;
+    -arrow-border-radius: 10px;
+    -arrow-base: 18px;
+    -arrow-rise: 8px;
+}
+
+.ipscan-menu {
+    background-color: #0f1417;
+    border: 1px solid #22303a;
+    border-radius: 10px;
+    padding: 12px;
+    spacing: 8px;
+    font-family: "JetBrains Mono", "Fira Mono", "DejaVu Sans Mono", monospace;
+}
+
+/* ---------------------------------------------------------------- *
+ * Header
+ * ---------------------------------------------------------------- */
+
+.ipscan-header {
+    spacing: 8px;
+    padding: 2px 2px 6px 2px;
+}
+
+.ipscan-title {
+    color: #cfe3ec;
+    font-size: 10.5pt;
+    font-weight: bold;
+}
+
+.ipscan-progress {
+    color: #fbbf24;
+    font-size: 9pt;
+}
+
+/* ---------------------------------------------------------------- *
+ * Form
+ * ---------------------------------------------------------------- */
+
+.ipscan-form {
+    spacing: 6px;
+    padding-bottom: 4px;
+}
+
+.ipscan-row {
+    spacing: 8px;
+}
+
+.ipscan-fieldlabel {
+    color: #6e838f;
+    font-size: 9pt;
+    min-width: 46px;
+    padding: 4px 0;
+}
+
+.ipscan-entry {
+    background-color: #16202a;
+    border: 1px solid #274050;
+    border-radius: 6px;
+    color: #cfe3ec;
+    font-size: 9.5pt;
+    padding: 6px 9px;
+    selection-background-color: #2f5568;
+}
+
+.ipscan-entry:focus {
+    border-color: #4ade80;
+}
+
+.ipscan-entry:insensitive {
+    color: #46545e;
+    border-color: #1c2830;
+}
+
+.ipscan-toggle {
+    background-color: #16202a;
+    border: 1px solid #274050;
+    border-radius: 6px;
+    color: #6e838f;
+    font-size: 9pt;
+    padding: 6px 14px;
+    min-width: 34px;
+}
+
+.ipscan-toggle:hover {
+    border-color: #3d6478;
+    color: #cfe3ec;
+}
+
+.ipscan-toggle-on {
+    background-color: #14301f;
+    border-color: #4ade80;
+    color: #4ade80;
+}
+
+.ipscan-filter {
+    background-color: #16202a;
+    border: 1px solid #274050;
+    border-radius: 6px;
+    color: #9db2bd;
+    font-size: 9pt;
+    padding: 6px 10px;
+}
+
+.ipscan-filter:hover {
+    border-color: #3d6478;
+    color: #cfe3ec;
+}
+
+.ipscan-start {
+    background-color: #14301f;
+    border: 1px solid #2f6b45;
+    border-radius: 6px;
+    color: #4ade80;
+    font-size: 9.5pt;
+    font-weight: bold;
+    padding: 6px 20px;
+}
+
+.ipscan-start:hover {
+    background-color: #1a4029;
+    border-color: #4ade80;
+}
+
+/* Stopping is a different action from starting, so it does not look alike. */
+.ipscan-start-active {
+    background-color: #3a1f1f;
+    border-color: #a04141;
+    color: #f87171;
+}
+
+.ipscan-start-active:hover {
+    background-color: #4a2626;
+    border-color: #f87171;
+}
+
+/* ---------------------------------------------------------------- *
+ * Results table
+ * ---------------------------------------------------------------- */
+
+.ipscan-thead {
+    spacing: 8px;
+    padding: 6px 2px 4px 2px;
+    border-bottom: 1px solid #22303a;
+}
+
+.ipscan-th {
+    color: #55686f;
+    font-size: 8pt;
+    font-weight: bold;
+}
+
+.ipscan-scroll {
+    padding: 0;
+}
+
+.ipscan-rows {
+    spacing: 0;
+    padding: 2px 0;
+}
+
+.ipscan-tr {
+    spacing: 8px;
+    padding: 5px 2px;
+    border-radius: 4px;
+}
+
+.ipscan-tr:hover {
+    background-color: #16212a;
+}
+
+.ipscan-tr-dead .ipscan-td {
+    color: #45555e;
+}
+
+.ipscan-td {
+    color: #9db2bd;
+    font-size: 9pt;
+}
+
+.ipscan-col-ip {
+    min-width: 118px;
+}
+
+.ipscan-col-ping {
+    min-width: 68px;
+}
+
+/* The host column takes the remaining width, so it sets no minimum. */
+.ipscan-col-host {
+    padding-right: 4px;
+}
+
+.ipscan-col-ports {
+    min-width: 88px;
+}
+
+.ipscan-alive {
+    color: #4ade80;
+}
+
+.ipscan-open {
+    color: #4ade80;
+    font-weight: bold;
+}
+
+.ipscan-empty {
+    color: #55686f;
+    font-size: 9pt;
+    padding: 18px 8px;
+}
+
+/* ---------------------------------------------------------------- *
+ * Status bar
+ * ---------------------------------------------------------------- */
+
+.ipscan-statusbar {
+    padding: 6px 2px 0 2px;
+    border-top: 1px solid #22303a;
+}
+
+.ipscan-status {
+    color: #55686f;
+    font-size: 8.5pt;
+}
+
+.ipscan-status-good {
+    color: #4ade80;
+}
+
+.ipscan-status-warn {
+    color: #fbbf24;
+}
+
+.ipscan-status-error {
+    color: #f87171;
+}

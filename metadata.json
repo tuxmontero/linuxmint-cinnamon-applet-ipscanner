@@ -1,0 +1,9 @@
+{
+    "uuid": "ipscan@jonathan",
+    "name": "IP Scanner",
+    "description": "Discover devices on your local network from the panel",
+    "icon": "ipscan-symbolic",
+    "version": "1.0.0",
+    "max-instances": "1",
+    "cinnamon-version": ["4.8", "5.0", "5.2", "5.4", "5.6", "5.8", "6.0", "6.2", "6.4"]
+}
